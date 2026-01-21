@@ -64,6 +64,19 @@ The business requires a **structured, role-based access management framework** t
 - Hands-on IAM configuration or coding
 
 ---
+## High-Level Solution Context (BA Perspective)
+
+The solution is designed around AWS IAM as the centralized access control layer for a cloud-based SaaS platform.
+
+From a Business Analyst perspective:
+- AWS IAM is used conceptually to manage **who can access what**, not how infrastructure is built.
+- Access decisions are driven by **business roles**, not individual permissions.
+- Engineering teams configure IAM roles and policies based on approved business rules.
+- Security and compliance teams rely on IAM audit logs for governance and reviews.
+
+This separation ensures clear ownership:
+- Business defines access intent and governance.
+- Engineering implements technical configuration.
 
 ## Business Analyst Responsibilities
 
